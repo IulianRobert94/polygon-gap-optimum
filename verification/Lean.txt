@@ -1,0 +1,19 @@
+CyclotomicGap.uniform_envelope {r : ℕ} (hr : 3 ≤ r) (ht : r ≠ 12) (hs : ¬Split r) :
+  num r ^ 2 * discount r < den r ^ 2 * 2 ^ r.totient
+CyclotomicGap.node_bounds {r k : ℕ} {a b : Bool} (h : pairAdmitted r a b) (hk : k ≤ 16) : nodeOK r k a b
+CyclotomicGap.degree42_impossible.{u_1} {K : Type u_1} [Field K] [CharZero K] {L Q : Polynomial K} {c w d : K}
+  (hc : c ≠ 0) (hm : L.Monic) (hn : Q.Monic) (hl : L.natDegree = 10) (hq : Q.natDegree = 21)
+  (hwd : d = 0 ∧ w ≠ 0 ∧ w ≠ 1 ∨ d = 1 ∧ w = 0) : Q ^ 2 - Polynomial.C c ≠ polygon w d * L ^ 3
+CyclotomicGap.model_optimal {r h a b D q : ℕ} {G V : ℝ} (c : Shape r h a b D q) (e : Integrated r h G V) :
+  beta ≤ (↑D - ↑q) * V / G ∧ (beta = (↑D - ↑q) * V / G → r = 12 ∧ h = 0 ∧ a = 0 ∧ b = 0 ∧ D = 48 ∧ q = 2)
+'CyclotomicGap.totient_cubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CyclotomicGap.tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CyclotomicGap.uniform_envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CyclotomicGap.node_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CyclotomicGap.no_profile_42' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CyclotomicGap.degree42_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CyclotomicGap.rho_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CyclotomicGap.beta_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CyclotomicGap.model_optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CyclotomicGap.quartic_identity' depends on axioms: [propext, Quot.sound]
+'CyclotomicGap.sharp_data' depends on axioms: [propext, Classical.choice, Quot.sound]

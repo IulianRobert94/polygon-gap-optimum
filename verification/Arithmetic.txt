@@ -1,0 +1,11 @@
+Uniform comparisons for 239 sizes below 250
+Two-rate comparisons at 527 nodes
+Prime modulus 1033
+D=46, deg R=168, [w^168]R=911, [w^14]R=382
+  gcd(H(w),H(1-w))=1, resultant at the axial pole=382
+D=45, deg R=168, [w^168]R=560, [w^14]R=909
+  gcd(H(w),H(1-w))=1, resultant at the axial pole=909
+D=44, binomial formula checked at all 1033 residues
+D=44, degrees 780 and 840, leading coefficients 862 and 191, gcd=1
+223 nonempty sets over one modulo dihedral symmetry
+  classes by size [1, 6, 12, 29, 38, 50, 38, 29, 12, 6, 1, 1], all residual gcds equal 1
